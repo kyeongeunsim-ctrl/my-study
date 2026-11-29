@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+  basePath: '/my-study',
+  trailingSlash: true,
   typescript: {
     ignoreBuildErrors: true,
   },
